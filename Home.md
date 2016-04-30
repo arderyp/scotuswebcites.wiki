@@ -1,3 +1,6 @@
+# Known Issues
+* archiving YouTube and other video hosting sites
+
 # Example Cron Jobs:
 ```
 MAILTO="scotuswebcites@gmail.com"
